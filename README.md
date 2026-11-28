@@ -18,23 +18,16 @@
     "Generative AI / LLM Applications"
   ],
   "skills": {
-    "languages": ["JavaScript", "TypeScript", "Python", "Java", "C++", "SQL", "Go"],
-    "frontend": ["React", "Next.js", "Tailwind CSS", "HTML5", "CSS3"],
+    "languages": ["JavaScript", "TypeScript", "Python", "Java", "C++", "SQL", "Go", "Dart"],
+    "frontend": ["React", "Next.js", "Tailwind CSS", "HTML5", "CSS3", "Flutter"],
     "backend": ["Node.js", "Express", "FastAPI", "REST APIs"],
     "dataScience": ["Pandas", "NumPy", "scikit-learn", "Matplotlib", "Jupyter", "tensorFlow", "PyTorch"],
     "genAI": ["LLMs", "Prompt Engineering", "LangChain", "RAG", "OpenAI API", "LangGraph"],
     "tools": ["Git", "GitHub", "Docker", "VS Code", "Postman", "Kubernet"]
   },
-  "projects": {
-    "Bytebin": {
-      "tagline": "A GitHub fallback that fills GitHub's gaps and gives developers a better environment to grow",
-      "status": "In development",
-      "role": "Founder & Developer"
-    }
-  },
   "currently": {
     "status": "Freelancing",
-    "workingOn": "Bytebin — a GitHub fallback that fills GitHub's gaps and gives developers a better environment to grow",
+    "workingOn": "WeOrNot : A platfrom which help people to do blindly trust on every shoping website and do shoping freely",
     "learning": "Advanced Generative AI & MLOps",
     "openTo": ["Freelance projects", "Collaboration"]
   },
