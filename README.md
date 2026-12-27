@@ -5,7 +5,7 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · tanushpatel-git</sub></p>
 <h1>Tanush Patel</h1>
-<h2>Frontend or full-stack engineer</h2>
+<h2>Data Science or Full-Stack Engineer</h2>
 <p>Student Developer || Java Programmer || Full Stack Developer || Data Science Enthusiastics || System Design Voice ||</p>
 <p><strong>● Building and sharing work in public</strong></p>
 <p><sub>Based in Bhopal</sub></p>
